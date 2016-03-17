@@ -1,5 +1,11 @@
+
+**If there's a feature you think is worth add that's not on this list, open an issue to suggest it.**
+
 # Things to do in future versions
-* When using lat/long as start/destination in Apple Maps on iOS, use reverse-geocoding to display name of start/destination
+* Support launching 3rd party navigation apps
+  * _This is in progress on [v3 branch](https://github.com/dpa99c/phonegap-launch-navigator/tree/v3)_
+  * Add convenience methods for iOS to check for and launch individual apps
+* Offer the plugin API as a generic Angular Service to allow user of deferred promises for async calls
 
 # Things that have been done
 * ~~Add iOS-specific function to check if Google Maps is available on device~~
