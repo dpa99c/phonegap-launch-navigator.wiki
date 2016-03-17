@@ -1,5 +1,5 @@
 
-**If there's a feature you think is worth add that's not on this list, open an issue to suggest it.**
+**If there's a feature you think is worth adding that's not on this list, open an issue to suggest it.**
 
 # Things to do in future versions
 * Support launching 3rd party navigation apps
