@@ -1,3 +1,14 @@
+##v3.0.3
+
+- Fix issue #58
+- Merge pull request #61
+
+##v3.0.2
+
+- Add debug logging of geocoding operations
+- Fix issues #13, #59
+- Support alternate API signature: navigate(start, successCallback, errorCallback, options) - resolves #55.
+
 ##v3.0.1
 
 Replaced legacy Apache HTTP client with OkHttp client on Android to prevent Gradle build issues
