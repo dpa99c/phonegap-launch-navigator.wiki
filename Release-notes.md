@@ -1,3 +1,8 @@
+##v3.0.4
+
+- When reversing geocoding on iOS, use original coordinate as result rather than geocoder result. Resolves #61.
+- Add explicit support for Yandex Navigator on Android
+
 ##v3.0.3
 
 - Fix issue #58
