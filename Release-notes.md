@@ -1,3 +1,8 @@
+##v3.1.0
+- Add support for Sygic, HERE Maps and Moovit apps to Android & iOS
+- Add ability to customise header title and cancel button text of app selection dialog
+- Enable specification of app-specific extra parameters where possible
+
 ##v3.0.4
 
 - When reversing geocoding on iOS, use original coordinate as result rather than geocoder result. Resolves #61.
