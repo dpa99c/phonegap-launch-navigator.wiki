@@ -1,1 +1,1 @@
-See the [Roadmap](https://github.com/dpa99c/phonegap-launch-navigator/wiki/Roadmap)
+See [release notes](https://github.com/dpa99c/phonegap-launch-navigator/wiki/Release-notes) for change history
