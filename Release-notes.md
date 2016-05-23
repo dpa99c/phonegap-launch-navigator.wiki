@@ -1,3 +1,6 @@
+##v3.1.1
+- Bug fix: remove anomalous module declaration from Android JS implementation. Fixes #72.
+
 ##v3.1.0
 - Add support for Sygic, HERE Maps and Moovit apps to Android & iOS
 - Add ability to customise header title and cancel button text of app selection dialog
