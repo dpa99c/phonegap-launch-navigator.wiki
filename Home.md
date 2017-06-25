@@ -1,1 +1,1 @@
-See [release notes](https://github.com/dpa99c/phonegap-launch-navigator/wiki/Release-notes) for change history
+- [App location type support](https://github.com/dpa99c/phonegap-launch-navigator/wiki/App-location-type-support)
