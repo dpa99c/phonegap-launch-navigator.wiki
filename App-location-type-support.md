@@ -1,5 +1,3 @@
-# App location type support 
-
 The following table details which types of location input are supported by which apps.
 
 - An "address" e.g. "Buckingham Palace, London, UK"
