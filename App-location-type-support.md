@@ -31,7 +31,7 @@ The following table details which types of location input are supported by which
 | iOS | Lyft | | X |
 | Windows | Bing Maps | X | X |
 
-<a name="apple_maps_uri">[1]</a>: By default, the plugin uses the Apple Maps URI scheme as the launch method. 
+<a name="apple_maps_uri">[1]</a>: By default, the plugin uses the [Apple Maps URI scheme](https://developer.apple.com/library/content/featuredarticles/iPhoneURLScheme_Reference/MapLinks/MapLinks.html) as the launch method. 
 - This is because the native MapKit class launch method doesn't support direct launching using an address string without first geocoding it. 
 - But the MapKit class launch method supports [additional launch options](https://developer.apple.com/documentation/mapkit/mkmapitem/launch_options_dictionary_keys?language=objc) which are not available via the URI scheme launch method.
 - The Apple Maps launch method is specified by passing the `useMapKit` option to the `navigate()` function.
