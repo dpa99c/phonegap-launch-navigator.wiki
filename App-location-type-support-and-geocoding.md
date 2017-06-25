@@ -40,6 +40,6 @@ If `navigate()` is passed a location type which the selected app doesn't support
 
 - by default it will attempt to geocode an address to lat/long coords or reverse-geocode lat/lon coords to an address. 
 - error callback will be invoked if:
- - geocoding is disabled by passing `enableGeocoding: false` in the options object
- - there is no internet connection to perform the remote geocode operation
- - geocoding fails (e.g. an address cannot be found for the given lat/long coords)
+  - geocoding is disabled by passing `enableGeocoding: false` in the options object
+  - there is no internet connection to perform the remote geocode operation
+  - geocoding fails (e.g. an address cannot be found for the given lat/long coords)
