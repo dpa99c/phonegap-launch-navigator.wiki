@@ -1,5 +1,5 @@
 - Google Maps
-  - [iOS](https://developers.google.com/maps/documentation/urls/ios-urlscheme
+  - [iOS](https://developers.google.com/maps/documentation/urls/ios-urlscheme)
   - [Android](https://developers.google.com/maps/documentation/urls/android-intents#launch_turn-by-turn_navigation)
 - [Waze](https://www.waze.com/en-GB/about/dev)
 - [Citymapper](https://citymapper.com/tools/1053/launch-citymapper-for-directions)
