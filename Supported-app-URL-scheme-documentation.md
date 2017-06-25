@@ -1,0 +1,17 @@
+- Google Maps
+  - [iOS](https://developers.google.com/maps/documentation/urls/ios-urlscheme
+  - [Android](https://developers.google.com/maps/documentation/urls/android-intents#launch_turn-by-turn_navigation)
+- [Waze](https://www.waze.com/en-GB/about/dev)
+- [Citymapper](https://citymapper.com/tools/1053/launch-citymapper-for-directions)
+- [Uber](https://developer.uber.com/docs/riders/ride-requests/tutorials/deep-links/introduction#standard-deep-link)
+- [Yandex Navigator](https://translate.google.co.uk/translate?hl=en&sl=ru&u=https://tech.yandex.ru/yandex-apps-launch/maps/doc/concepts/About-docpage/&prev=search)
+- Sygic
+  - [iOS](https://developers.sygic.com/documentation.php?action=customurl_ios)
+  - [Android](https://developers.sygic.com/documentation.php?action=customurl_android)
+- [HERE Maps](https://developer.here.com/documentation/download/aggregated_platform_use_cases_hlp/1.0.0/Mobility%20On-Demand%20v1.0.0%20White%20Paper.pdf)
+- [Moovit](https://www.developers.moovitapp.com/deeplinking-your-app)
+- [Lyft](https://developer.lyft.com/v1/docs/deeplinking)
+- [Navigon](http://www.navigon.com/portal/common/faq/files/NAVIGON_AppInteract.pdf)
+- [The Transit App](https://transitapp.com/developers)
+- [Tomtom](https://www.ietf.org/mail-archive/web/uri-review/current/msg00614.html)
+- [Bing Maps](https://docs.microsoft.com/en-us/windows/uwp/launch-resume/launch-maps-app)
