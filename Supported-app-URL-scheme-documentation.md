@@ -1,3 +1,6 @@
+- Apple Maps - depending on launch method:
+  - [URI scheme](https://developer.apple.com/library/content/featuredarticles/iPhoneURLScheme_Reference/MapLinks/MapLinks.html)
+  - [MapKit Launch Options](https://developer.apple.com/documentation/mapkit/mkmapitem/launch_options_dictionary_keys?language=objc)
 - Google Maps
   - [iOS](https://developers.google.com/maps/documentation/urls/ios-urlscheme)
   - [Android](https://developers.google.com/maps/documentation/urls/android-intents#launch_turn-by-turn_navigation)
