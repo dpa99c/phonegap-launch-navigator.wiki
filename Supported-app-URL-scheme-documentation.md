@@ -18,3 +18,6 @@
 - [The Transit App](https://transitapp.com/developers)
 - [Tomtom](https://www.ietf.org/mail-archive/web/uri-review/current/msg00614.html)
 - [Bing Maps](https://docs.microsoft.com/en-us/windows/uwp/launch-resume/launch-maps-app)
+- MAPS.ME
+  - [Android](https://github.com/mapsme/api-android/wiki/Build-Route-and-Show-On-Map-via-Intent#build-the-route)
+  - [iOS](https://github.com/mapsme/omim/issues/6386#issuecomment-316653705)
