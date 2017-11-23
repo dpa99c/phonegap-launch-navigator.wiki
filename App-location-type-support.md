@@ -17,6 +17,7 @@ The following table details which types of location input are supported by which
 | Android | Lyft | | X |
 | Android | MAPS.ME | | X |
 | Android | Cabify | | X |
+| Android | Baidu Maps | X | X |
 | iOS | Apple Maps - URI scheme <sup>[\[1\]](#apple_maps_uri)</sup> | X | X |
 | iOS | Apple Maps - MapKit class <sup>[\[2\]](#apple_maps_mapkit)</sup>| | X |
 | iOS | Google Maps | X | X |
@@ -33,6 +34,7 @@ The following table details which types of location input are supported by which
 | iOS | Lyft | | X |
 | iOS | MAPS.ME | | X |
 | iOS | Cabify | | X |
+| iOS | Baidu Maps | X | X |
 | Windows | Bing Maps | X | X |
 
 <a name="apple_maps_uri">[1]</a>: By default, the plugin uses the [Apple Maps URI scheme](https://developer.apple.com/library/content/featuredarticles/iPhoneURLScheme_Reference/MapLinks/MapLinks.html) as the launch method. 
