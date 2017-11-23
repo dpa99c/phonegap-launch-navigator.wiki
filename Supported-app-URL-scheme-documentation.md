@@ -22,3 +22,6 @@
   - [Android](https://github.com/mapsme/api-android/wiki/Build-Route-and-Show-On-Map-via-Intent#build-the-route)
   - [iOS](https://github.com/mapsme/omim/issues/6386#issuecomment-316653705)
 - [Cabify](http://developers.cabify.com/#mobile-deeplink)
+- Baidu Maps
+  - [Android](http://lbsyun.baidu.com/index.php?title=uri/api/android)
+  - [iOS](http://lbsyun.baidu.com/index.php?title=uri/api/ios)
