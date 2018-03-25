@@ -1,2 +1,3 @@
 - [App location type support](https://github.com/dpa99c/phonegap-launch-navigator/wiki/App-location-type-support)
 - [Supported app URL scheme documentation](https://github.com/dpa99c/phonegap-launch-navigator/wiki/Supported-app-URL-scheme-documentation)
+- [Last working app version tested](https://github.com/dpa99c/phonegap-launch-navigator/wiki/Last-working-app-version-tested)
