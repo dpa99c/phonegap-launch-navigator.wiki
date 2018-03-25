@@ -21,6 +21,7 @@ If the location input type passed to the plugin is not supported by the target a
 | Android | Cabify | | X |
 | Android | Baidu Maps | X | X |
 | Android | 99 Taxi | | X |
+| Android | Gaode | | X |
 | iOS | Apple Maps - URI scheme <sup>[\[1\]](#apple_maps_uri)</sup> | X | X |
 | iOS | Apple Maps - MapKit class <sup>[\[2\]](#apple_maps_mapkit)</sup>| | X |
 | iOS | Google Maps | X | X |
@@ -39,6 +40,7 @@ If the location input type passed to the plugin is not supported by the target a
 | iOS | Cabify | | X |
 | iOS | Baidu Maps | X | X |
 | iOS | 99 Taxi | | X |
+| iOS | Gaode | | X |
 | Windows | Bing Maps | X | X |
 
 <a name="apple_maps_uri">[1]</a>: By default, the plugin uses the [Apple Maps URI scheme](https://developer.apple.com/library/content/featuredarticles/iPhoneURLScheme_Reference/MapLinks/MapLinks.html) as the launch method. 
