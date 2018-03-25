@@ -2,8 +2,11 @@ The following list indicates what version of navigation apps were last tested an
 
 ## Android
 - 99 Taxi v6.2.8
+- Citymapper: v5.15 
+  - Note: As of v7.30.0 the documented URL scheme is currently only with working input coordinates (not addresses)
 
 ## iOS
-- Citymapper: 6.26.2
-- Cabify 7.1.6
+- Citymapper: v5.15 
+  - Note: As of v6.26.2 the documented URL scheme is not currently working
+- Cabify v7.1.6
 - 99 Taxi v6.2.8
