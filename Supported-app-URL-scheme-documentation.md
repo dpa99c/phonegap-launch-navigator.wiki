@@ -25,3 +25,4 @@
 - Baidu Maps
   - [Android](http://lbsyun.baidu.com/index.php?title=uri/api/android)
   - [iOS](http://lbsyun.baidu.com/index.php?title=uri/api/ios)
+- [99 Taxi](https://docs.google.com/document/d/1DtYtvetWRPh-gdsDGCH0hREQVvWJH9YFGsM4_C5p1zU/edit)
