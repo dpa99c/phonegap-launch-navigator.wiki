@@ -10,4 +10,4 @@ The following list indicates what version of navigation apps were last tested an
 - Citymapper: v6.26.2
 - Cabify v7.1.6
 - 99 Taxi v6.2.8
-- Gaode/Amap:v8.35.0
+- Gaode/Amap: v8.35.0
