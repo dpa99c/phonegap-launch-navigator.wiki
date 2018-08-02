@@ -4,7 +4,7 @@
 - Google Maps
   - [iOS](https://developers.google.com/maps/documentation/urls/ios-urlscheme#add_navigation_to_your_app)
   - [Android](https://developers.google.com/maps/documentation/urls/android-intents#launch_turn-by-turn_navigation)
-- [Waze](https://www.waze.com/en-GB/about/dev)
+- [Waze](https://developers.google.com/waze/deeplinks/#navigate-to-location)
 - [Citymapper](https://citymapper.com/tools/1053/launch-citymapper-for-directions)
 - [Uber](https://developer.uber.com/docs/riders/ride-requests/tutorials/deep-links/introduction#standard-deep-link)
 - [Yandex Navigator](https://translate.google.co.uk/translate?hl=en&sl=ru&u=https://tech.yandex.ru/yandex-apps-launch/maps/doc/concepts/About-docpage/&prev=search)
